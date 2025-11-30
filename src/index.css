@@ -1,0 +1,11 @@
+@font-face {
+  font-family: "Joost";
+  src: url("/src/assets/fonts/Joost-Medium.ttf") 
+  
+}
+
+@import "tailwindcss";
+
+@theme{
+  --font-joost:joost," sans-serif";
+}
